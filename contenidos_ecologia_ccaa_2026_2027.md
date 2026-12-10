@@ -221,11 +221,11 @@ ok **Práctica: Construcción de un mapa de diversidad de Sierra Nevada.** <span
 
 ---
 
-**Tarea: Efecto del aumento en la concentración de CO₂ en el funcionamiento de los ecosistemas terrestres y acuáticos**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #8D26F5; border-radius: 5px; padding: 5px; font-weight: bold;"> Tarea</span> 
+ok **Tarea: Efecto del aumento en la concentración de CO₂ en el funcionamiento de los ecosistemas terrestres**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #8D26F5; border-radius: 5px; padding: 5px; font-weight: bold;"> Tarea</span> 
 
-  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/2025_2026/guion_actividad_efecto_aumento_co2.html)
-  + [Descargar material](https://zenodo.org/records/18121831/files/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18121831.svg)](https://doi.org/10.5281/zenodo.18121831)
-  + [Ver material en Github](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/tree/2025_2026)
+  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/2026_2027/guion_actividad_efecto_aumento_co2.html)
+  + [Descargar material](https://zenodo.org/records/25047881/files/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25047881.svg)](https://doi.org/10.5281/zenodo.25047881)
+  + [Ver material en Github](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/tree/2026_2027)
 
 ---
 
