@@ -98,11 +98,11 @@ ok**Poblaciones. Explotación de poblaciones.**  <span style="display: inline-bl
 
 ---
 
- **Analizando la estructura de las poblaciones más importantes de los ecosistemas de Sierra Nevada**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #4caf50; border-radius: 5px; padding: 5px; font-weight: bold;"> Prácticas</span> 
+Ok **Analizando la estructura de las poblaciones más importantes de los ecosistemas de Sierra Nevada**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #4caf50; border-radius: 5px; padding: 5px; font-weight: bold;"> Prácticas</span> 
 
-  + [Guión dinámico](https://raw.githack.com/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA/2025_2026/guion_estructura_poblaciones.html). 
-  + [Descargar material](https://zenodo.org/records/17444861/files/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17444861.svg)](https://doi.org/10.5281/zenodo.17444861)
-  + [Ver material en Github](https://github.com/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA/releases/tag/2025_2026)
+  + [Guión dinámico](https://raw.githack.com/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA/2026_2027/guion_estructura_poblaciones.html). 
+  + [Descargar material](https://zenodo.org/records/25183540/files/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25183540.svg)](https://doi.org/10.5281/zenodo.25183540)
+  + [Ver material en Github](https://github.com/aprendiendo-cosas/P_estructura_pobs_ecologia_CCAA/releases/tag/2026_2027)
 
 ---
 
