@@ -205,11 +205,11 @@ ok **Práctica: Construcción de un mapa de diversidad de Sierra Nevada.** <span
 
 ---
 
-**Práctica: Cuantificación de la producción primaria de los ecosistemas. **  <span style="display: inline-block; font-size: 12px; color: white; background-color: #4caf50; border-radius: 5px; padding: 5px; font-weight: bold;"> Prácticas</span>  
+ok **Práctica: Cuantificación de la producción primaria de los ecosistemas. **  <span style="display: inline-block; font-size: 12px; color: white; background-color: #4caf50; border-radius: 5px; padding: 5px; font-weight: bold;"> Prácticas</span>  
 
-+ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/2025_2026/guion_ndvi.html)
-+ [Descargar material](https://zenodo.org/records/18135105/files/aprendiendo-cosas/P_NDVI_ecologia_ccaa-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18135105.svg)](https://doi.org/10.5281/zenodo.18135105)
-+ [Ver material en Github](https://github.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/tree/2025_2026)
++ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/2026_2027/guion_ndvi.html)
++ [Descargar material](https://zenodo.org/records/25185015/files/aprendiendo-cosas/P_NDVI_ecologia_ccaa-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25185015.svg)](https://doi.org/10.5281/zenodo.25185015)
++ [Ver material en Github](https://github.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/tree/2026_2027)
 
 ---
 
