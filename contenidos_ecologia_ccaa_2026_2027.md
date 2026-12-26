@@ -229,11 +229,11 @@ ok **Tarea: Efecto del aumento en la concentración de CO₂ en el funcionamient
 
 ---
 
-**Ecosistemas. Sucesión ecológica. ** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> <span style="display: inline-block; font-size: 12px; color: white; background-color: #E68532; border-radius: 5px; padding: 5px; font-weight: bold;"> Aplicación</span> 
+ok **Ecosistemas. Sucesión ecológica. ** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
 
-+ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/2023_2024/guion_sucesion.html)
-+ [Descargar material](https://zenodo.org/records/13944532/files/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa-2023_2024.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13944532.svg)](https://doi.org/10.5281/zenodo.13944532)
-+ [Ver material en Github](https://github.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/tree/2023_2024)
++ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/2026_2027/guion_sucesion.html)
++ [Descargar material](https://zenodo.org/records/25666632/files/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25666632.svg)](https://doi.org/10.5281/zenodo.25666632)
++ [Ver material en Github](https://github.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/tree/2026_2027)
 
 ---
 
