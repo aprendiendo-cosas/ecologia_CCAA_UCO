@@ -164,11 +164,11 @@ ok **Práctica: Construcción de un mapa de diversidad de Sierra Nevada.** <span
 
 ---
 
-**Comunidades. Competencia interespecífica. **  <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
+ok **Comunidades. Competencia interespecífica. **  <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
 
-  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_comp_inter_ecologia_ccaa/2025_2026/guion_competencia_interespecifica.html)
-  + [Descargar material](https://zenodo.org/records/17717021/files/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17717021.svg)](https://doi.org/10.5281/zenodo.17717021)
-  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_comp_inter_ecologia_ccaa/tree/2025_2026)
+  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_comp_inter_ecologia_ccaa/2026_2027/guion_competencia_interespecifica.html)
+  + [Descargar material](https://zenodo.org/records/25667512/files/aprendiendo-cosas/Te_comunidades_comp_inter_ecologia_ccaa-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667512.svg)](https://doi.org/10.5281/zenodo.25667512)
+  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_comp_inter_ecologia_ccaa/tree/2026_2027)
 
 ---
 
