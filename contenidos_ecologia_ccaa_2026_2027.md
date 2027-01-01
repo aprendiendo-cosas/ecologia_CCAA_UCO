@@ -237,11 +237,11 @@ ok **Ecosistemas. Sucesión ecológica. ** <span style="display: inline-block; f
 
 ---
 
-**Biosfera. Ciclos biogeoquímicos.**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
+ok**Biosfera. Ciclos biogeoquímicos.**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
 
-  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_ciclos_biogeo_ecologia_ccaa/2025_2026/guion_ciclos_biogeoquimicos.html)
-  + [Descargar material](https://zenodo.org/records/17936930/files/aprendiendo-cosas/Te_ciclos_biogeo_ecologia_ccaa-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17936930.svg)](https://doi.org/10.5281/zenodo.17936930)
-  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_ciclos_biogeo_ecologia_ccaa/tree/2025_2026)
+  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/2026_2027/guion_ciclos_biogeoquimicos.html)
+  + [Descargar material](https://zenodo.org/records/25837287/files/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa-2026_2027.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837287.svg)](https://doi.org/10.5281/zenodo.25837287)
+  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/tree/2026_2027)
 
 ---
 
@@ -253,11 +253,11 @@ ok **Ecosistemas. Sucesión ecológica. ** <span style="display: inline-block; f
 
 ---
 
-**Biosfera. Teoría de Gaia** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
+ok**Biosfera. Teoría de Gaia** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
 
-+ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/2025_2026/guion_gaia.html)
-+ [Descargar material](https://zenodo.org/records/18157900/files/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa-2025_2026.zip?download=1) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18157900.svg)](https://doi.org/10.5281/zenodo.18157900)
-+ [Ver material en Github](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/tree/2025_2026)
++ [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/2026_2027/guion_gaia.html)
++ [Descargar material](https://zenodo.org/records/25864532/files/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa-2026_2027.zip?download=1)[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25864532.svg)](https://doi.org/10.5281/zenodo.25864532)
++ [Ver material en Github](https://github.com/aprendiendo-cosas/Te_biosfera_gaia_ecologia_ccaa/tree/2026_2027)
 
 ---
 
