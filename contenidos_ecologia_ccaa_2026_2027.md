@@ -140,11 +140,11 @@ ok **Práctica: Construcción de un mapa de diversidad de Sierra Nevada.** <span
 
 ---
 
-**Comunidades. Biogeografía de islas. ** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
+ok **Comunidades. Biogeografía de islas. ** <span style="display: inline-block; font-size: 12px; color: white; background-color: #029BF9; border-radius: 5px; padding: 5px; font-weight: bold;"> Teoría</span> 
 
-  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa/2025_2026/guion_comunidades_biogeografia_islas.html)
-  + [Descargar material](https://zenodo.org/records/17378258/files/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa-2025_2026.zip?download=1)[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17378258.svg)](https://doi.org/10.5281/zenodo.17378258)
-  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa/tree/2025_2026)
+  + [Guión dinámico](https://rawcdn.githack.com/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa/2026_2027/guion_comunidades_biogeografia_islas.html)
+  + [Descargar material](https://zenodo.org/records/25908094/files/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa-2026_2027.zip?download=1)[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25908094.svg)](https://doi.org/10.5281/zenodo.25908094)
+  + [Ver material en Github](https://github.com/aprendiendo-cosas/Te_comunidades_biogeo_islas_ecologia_ccaa/tree/2026_2027)
 
 **Tarea: Comparación entre biogeografía de islas y teoría de metapoblaciones.**  <span style="display: inline-block; font-size: 12px; color: white; background-color: #8D26F5; border-radius: 5px; padding: 5px; font-weight: bold;"> Tarea</span> 
 
